@@ -1,8 +1,21 @@
-
+import java.util.Scanner;
 public class Operators {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
+		Scanner in = new Scanner(System.in);
+		System.out.print("Give me a number :");
+		int num = in.nextInt();
+		
+		int sub = num-1;
+		int multy = sub*3;
+		int add = multy+12;
+		int div = add/3;
+		int ad1 = div+5;
+		int sub1 = ad1-num;
+		
+		System.out.println("Your soluttion is :" + sub1);
+		// TODO Auto-generate;d method stub
 //		Have the user enter a number, like 22
 //		Subtract one from it,  22 – 1 = 21
 //		Multiply it with three. (21 x 3 = 63)

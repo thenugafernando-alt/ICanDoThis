@@ -44,6 +44,11 @@ public class ArraysPractice {
 		System.out.println("Avarage : "+ avarage);
 		
 		
+		for(int k = 0;k < dobsize.length; k++) {
+			
+			
+			
+		}
 	}
 
 }
