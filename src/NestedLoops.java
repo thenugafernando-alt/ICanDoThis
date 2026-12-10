@@ -13,6 +13,7 @@ public class NestedLoops {
 //		5	10	15	20	25	30
 //		6	12	18	24	30	36
 
+		System.out.println("x\t2");
 	}
 
 }
