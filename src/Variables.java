@@ -14,12 +14,22 @@ public class Variables {
 		Scanner in = new Scanner(System.in);
 		System.out.print("Give me a number :");
 		int num = in.nextInt();
+		
 		System.out.print("Give me a decimal number :");
 		double deci = in.nextDouble();
-		System.out.print("Give me a word");
-		String word = in.nextLine();
+		
+		System.out.print("Give me a word :");
+		String word = in.next();
 
-		int num1 = 
+		
+		int result = (int) deci;
+		
+		
+		String newstr = word.toUpperCase();
+
+		String new2 = newstr.substring(0, 3);
+		System.out.println (new2);
+		String newst = (int)
+		
+		}
 	}
-
-}
