@@ -19,13 +19,29 @@ public class Selection {
 		if (salary < 49020) {
 
 			int tax = salary / 100 * 15;
-			System.out.println("Your tax amount is :" + salary);
+			System.out.println("Your tax amount is :" + tax);
+			
+		} else if (salary > 48020 && salary <= 98040) {
+			
+			double tax2 = (0.15 * 49020) + (0.205 * (98040 - 49020));
+			System.out.println("Your tax amount is :" + tax2);
 
-		}
+		} else if (salary > 98040 && salary <= 151978) {
 
-		else {
-           double taxnew = (0.15*49020) + (0.205*(98040-49020)) + (0.26*(151978-98040)) + (0.29*(216511-151978))+ (0.33*(220000-216511));
+			double tax3 = (0.15 * 49020) + (0.205 * (98040 - 49020)) + (0.26 * (151978 - 98040));
+			System.out.println("Your tax amount is :" + tax3);
+
+		} else if (salary > 151978 && salary <= 216511) {
+
+			double tax4 = (0.15 * 49020) + (0.205 * (98040 - 49020)) + (0.26 * (151978 - 98040))
+					+ (0.29 * (216511 - 151978));
+			System.out.println("Your tax amount is :" + tax4);
+			
+		} else if (salary > 216511) {
+
+			double tax5 = (0.15 * 49020) + (0.205 * (98040 - 49020)) + (0.26 * (151978 - 98040))
+					+ (0.29 * (216511 - 151978)) + (0.33 * (220000 - 216511));
+			System.out.println("Your tax amount is :" + tax5);
 		}
 	}
-
 }
